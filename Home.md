@@ -5,4 +5,4 @@ This script is created via following instructions from http://nghiaho.com/?page_
 
 After installing Accord.Net in your empty project create 3 ref objects (blue objects in the image), 3 transform objects (red objects in the image) and a test object (yellow object in the image). Drag them to regarding public gameobject fields. Then you can Transform yellow object using Transformation Matrix calculated from RigidTransform. 
 
-[[https://github.com/alikanat001/RigidTransform/InitialState.pngalt=octocat]]
+[[https://github.com/alikanat001/RigidTransform/InitialState.pngalt=InitialState]]
